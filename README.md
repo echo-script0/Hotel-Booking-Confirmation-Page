@@ -24,9 +24,9 @@ Print receipt and add-to-calendar action buttons.
 
 ### Screenshot
 
-- Desktop: ![Screenshot](assets/Images/dektop.png)
+- Desktop: ![Screenshot](Assets/Images/dektop.png)
 
-- Mobile: ![Screenshot](assets/Images/mobile.png)
+- Mobile: ![Screenshot](Assets/Images/mobile.png)
 
 ### Links
 - Live Site URL: https://echo-script0.github.io/Hotel-Booking-Confirmation-Page/
